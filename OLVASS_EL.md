@@ -3,6 +3,7 @@
 Játékos tanulóprogram 4. osztályosoknak, a 2020-as NAT és kerettanterv anyagára építve.
 
 ## Indítás
+- **Online:** https://tudastar.digitalirattar.hu/tudas-sziget/ (a Tudástár választó oldaláról is elérhető). A `main` ágra küldött minden push után a GitHub Actions automatikusan feltölti; ehhez a repóban kell egy `NETHELY_SFTP_PASSWORD` titok.
 - Kattints duplán az **`index.html`** fájlra. Chrome-ban, Edge-ben, Firefoxban és Safariban is fut.
 - Nem kell telepíteni, és internet sem kell hozzá. Ha van net, egy szebb, kerekded betűtípust is letölt.
 - Tableten vagy telefonon is működik. Ehhez másold a teljes `Tudas-sziget` mappát az eszközre, vagy tedd ki egy tárhelyre.
